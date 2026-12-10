@@ -430,71 +430,91 @@
       </div>
     </section>
 
-    <!-- Projects Section: Add your project code here -->
-  <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-white/5 relative scroll-mt-20">
-    <div class="max-w-6xl mx-auto">
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-white/5 relative scroll-mt-20">
+      <div class="max-w-6xl mx-auto space-y-12">
+        <div class="flex flex-col items-center text-center space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-950/40 border border-purple-500/30 text-xs font-mono text-purple-300">
+            <i class="fa-solid fa-code-branch"></i> RECENT DEVELOPMENT WORK
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-display"><span class="gradient-accent">Projects</span></h2>
+          <p class="text-sm sm:text-base text-slate-400 max-w-2xl">My recent Python backend projects showcasing API development, asynchronous processing, authentication, database management, and automation.</p>
+        </div>
 
-      <div class="text-center mb-12">
-        <p class="text-cyan-400 font-mono text-sm mb-3">WHAT I'VE BUILT</p>
-        <h2 class="text-3xl sm:text-4xl font-extrabold">
-          Featured <span class="text-cyan-400">Projects</span>
-        </h2>
-        <p class="text-slate-400 mt-4">
-          Python backend projects demonstrating API development,
-          authentication, databases, and task automation.
-        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- SMARTEXPENSE PROJECT -->
+          <article class="glass-panel rounded-2xl overflow-hidden group flex flex-col">
+            <div class="relative h-48 bg-gradient-to-br from-purple-950 via-indigo-950 to-cyan-950 flex items-center justify-center overflow-hidden">
+              <div class="absolute w-52 h-52 rounded-full bg-purple-500/20 blur-3xl"></div>
+              <div class="relative text-center space-y-3">
+                <i class="fa-solid fa-wallet text-6xl text-cyan-300 group-hover:scale-110 transition-transform duration-300"></i>
+                <p class="font-mono text-xs tracking-[0.3em] text-cyan-200">SMARTEXPENSE / 01</p>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-500/30 text-emerald-300 text-xs">Recent</span>
+            </div>
+            <div class="p-6 space-y-5 flex-1 flex flex-col">
+              <div>
+                <h3 class="text-2xl font-bold font-display text-white group-hover:text-cyan-300 transition-colors">SmartExpense</h3>
+                <p class="text-cyan-300 text-xs font-mono mt-1">Team Expense &amp; Approval Portal</p>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed">A Python backend application for employee expense submissions and manager approvals. It includes email OTP verification, JWT authentication, expense validation, database operations, and automated email notifications using background workers.</p>
+              <div class="space-y-2">
+                <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Technology Stack</p>
+                <div class="flex flex-wrap gap-2 text-xs font-mono">
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-yellow-300">Python</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300">FastAPI</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-purple-300">SQLModel</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-blue-300">PostgreSQL</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-red-300">Redis</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-emerald-300">Celery</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-slate-300">Docker</span>
+                </div>
+              </div>
+              <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+                <span class="text-[10px] text-slate-500 font-mono">PYTHON BACKEND PROJECT</span>
+                <!-- Replace this profile URL with the direct SmartExpense repository URL when available. -->
+                <a href="https://github.com/gowripriya521?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-cyan-300 hover:text-purple-300 transition-colors whitespace-nowrap"><i class="fab fa-github mr-1"></i> View GitHub <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FOOD ORDER TRACKER PROJECT -->
+          <article class="glass-panel rounded-2xl overflow-hidden group flex flex-col">
+            <div class="relative h-48 bg-gradient-to-br from-emerald-950 via-teal-950 to-indigo-950 flex items-center justify-center overflow-hidden">
+              <div class="absolute w-52 h-52 rounded-full bg-emerald-500/20 blur-3xl"></div>
+              <div class="relative text-center space-y-3">
+                <i class="fa-solid fa-utensils text-6xl text-emerald-300 group-hover:scale-110 transition-transform duration-300"></i>
+                <p class="font-mono text-xs tracking-[0.3em] text-emerald-200">ORDER TRACKER / 02</p>
+              </div>
+            </div>
+            <div class="p-6 space-y-5 flex-1 flex flex-col">
+              <div>
+                <h3 class="text-2xl font-bold font-display text-white group-hover:text-emerald-300 transition-colors">Food Order Tracker</h3>
+                <p class="text-emerald-300 text-xs font-mono mt-1">Asynchronous Order Processing System</p>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed">A Python backend project that demonstrates asynchronous food-order processing. Background tasks handle payment processing, food preparation, packing, delivery dispatch, and feedback email notifications.</p>
+              <div class="space-y-2">
+                <p class="text-xs font-mono uppercase tracking-wider text-slate-400">Technology Stack</p>
+                <div class="flex flex-wrap gap-2 text-xs font-mono">
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-yellow-300">Python</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300">FastAPI</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-emerald-300">Celery</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-red-300">Redis</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-purple-300">Task Chains</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-blue-300">Groups &amp; Chords</span>
+                </div>
+              </div>
+              <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+                <span class="text-[10px] text-slate-500 font-mono">PYTHON BACKEND PROJECT</span>
+                <a href="https://github.com/gowripriya521/fastapi-celery-redis-order-tracker" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-emerald-300 hover:text-cyan-300 transition-colors whitespace-nowrap"><i class="fab fa-github mr-1"></i> View GitHub <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
+    <!-- END PROJECTS SECTION -->
 
-      <div class="grid md:grid-cols-2 gap-8">
-
-      <!-- SmartExpense Project -->
-      <div class="rounded-2xl border border-cyan-400/20 bg-slate-900/70 p-6">
-        <h3 class="text-xl font-bold text-white mb-3">
-          SmartExpense – Expense Approval Portal
-        </h3>
-
-        <p class="text-slate-400 text-sm mb-4">
-          A team expense management system with employee registration,
-          OTP verification, JWT authentication, expense submissions,
-          manager approvals, and automated email notifications.
-        </p>
-
-        <p class="text-cyan-300 text-sm mb-5">
-          Python · FastAPI · SQLModel · PostgreSQL · Redis · Celery · Docker
-        </p>
-
-        <a href="YOUR_SMARTEXPENSE_GITHUB_URL"
-           target="_blank"
-           class="text-cyan-400 hover:text-purple-400 font-semibold">
-          View on GitHub →
-        </a>
-      </div>
-
-      <!-- Food Order Tracker Project -->
-      <div class="rounded-2xl border border-purple-400/20 bg-slate-900/70 p-6">
-        <h3 class="text-xl font-bold text-white mb-3">
-          Food Order Tracker
-        </h3>
-
-        <p class="text-slate-400 text-sm mb-4">
-          A Python backend project that processes food orders
-          using background tasks and asynchronous task workflows.
-        </p>
-
-        <p class="text-purple-300 text-sm mb-5">
-          Python · FastAPI · Celery · Redis
-        </p>
-
-        <a href="https://github.com/gowripriya521/fastapi-celery-redis-order-tracker"
-           target="_blank"
-           class="text-purple-400 hover:text-cyan-400 font-semibold">
-          View on GitHub →
-        </a>
-      </div>
-
-    </div>
-  </div>
-</section>
 
     <!-- SKILLS MATRIX -->
     <section id="skills" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-white/5 bg-[#06070e]/60 relative">
