@@ -7,7 +7,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaddamgowripriya/)
   [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gowripriyagaddam@gmail.com)
  
-  <p align="center">
+  <p align="center"> 
     <strong>Turning ideas into intelligent, scalable, and user-friendly applications through clean code and innovative technology.</strong>
   </p>
 
