@@ -14,7 +14,7 @@
 </div>
 
 ---
-
+ 
 ## 📌 Overview
 
 This repository contains the source code for my personal developer portfolio. Built with a futuristic, obsidian-themed cinematic interface, it highlights my journey as an aspiring Full-Stack Developer, my technical competencies in Python and backend architectures, and my exploratory work in AI agent development.
